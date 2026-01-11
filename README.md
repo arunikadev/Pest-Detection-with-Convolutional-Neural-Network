@@ -109,7 +109,7 @@ pip install torch torchvision numpy matplotlib tqdm jcopdl
 Ensure the dataset is available in the appropriate folder structure in the `data/` directory
 
 ### 3. Training the Model
-Open and run the `Deteksi Hama.ipynb` notebook sequentially:
+Open and run the `pest-detection_with_cnn.ipynb` notebook sequentially:
 - Import libraries
 - Setup dataset & dataloader
 - Define model architecture

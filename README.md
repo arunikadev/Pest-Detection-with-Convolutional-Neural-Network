@@ -2,17 +2,17 @@
 
 This project is an implementation of a **Convolutional Neural Network (CNN)** model for classifying plant pest images into two categories: **invasive** (invasive pests) and **noninvasive** (non-invasive pests).
 
-## 📋 Description
+##  Description
 
 This model is built using PyTorch to detect and classify pests based on images. The dataset is split into training and testing data, processed with various augmentation techniques to improve model performance.
 
-## 🎯 Objectives
+##  Objectives
 
 - Build a CNN model for binary classification of plant pests
 - Achieve high accuracy in distinguishing between invasive and non-invasive pests
 - Implement data augmentation techniques to improve model generalization
 
-## 📊 Dataset
+##  Dataset
 
 The dataset consists of pest images categorized into 2 classes:
 - **invasive**: Dangerous invasive pests
@@ -47,7 +47,7 @@ data/
 - **Crop Size**: 64x64 pixels
 - **Input Shape**: (128, 3, 64, 64) - RGB images
 
-## 🏗️ Model Architecture
+##  Model Architecture
 
 The model uses a **Custom CNN** architecture with the following structure:
 
@@ -68,14 +68,14 @@ Linear Block 2: 256 → 2 (LogSoftmax activation)
 
 **Total Parameters**: Compact model with efficient architecture
 
-## ⚙️ Training Configuration
+##  Training Configuration
 
 - **Loss Function**: NLLLoss (Negative Log Likelihood)
 - **Optimizer**: AdamW with learning rate 0.001
 - **Device**: CUDA (GPU) if available
 - **Callbacks**: Early stopping with patience of 4 epochs
 
-## 📈 Training Results
+##  Training Results
 
 The model was trained for multiple epochs with the following results:
 
@@ -98,7 +98,7 @@ The model was trained for multiple epochs with the following results:
 - Testing accuracy increased from 69% to 88%
 - Early stopping mechanism prevents overfitting
 
-## 🚀 Usage
+##  Usage
 
 ### 1. Install Dependencies
 ```bash
@@ -126,7 +126,7 @@ with torch.no_grad():
     # 0: invasive, 1: noninvasive
 ```
 
-## 📦 Dependencies
+##  Dependencies
 
 - **Python 3.x**
 - **PyTorch** - Deep learning framework
@@ -136,16 +136,13 @@ with torch.no_grad():
 - **tqdm** - Progress bar
 - **jcopdl** - Custom layers & callbacks
 
-## 📝 Notes
+##  Notes
 
 - Model uses CUDA for GPU acceleration if available
 - Data augmentation significantly helps improve model performance
 - Early stopping is implemented to prevent overfitting
 - Model is saved in the `model/` directory after training
 
-## 👨‍💻 Author
-
-Created as part of Deep Learning education with a focus on Convolutional Neural Networks.
 
 ## 📄 License
 
